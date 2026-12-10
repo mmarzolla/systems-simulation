@@ -46,6 +46,6 @@ public class RandExp {
     }
 
     public double nextDouble( ) {
-        return Math.log(1-rng.nextDouble())/(-lambda);
+        return Math.log((1-rng.nextDouble())/lambda)/(-lambda);
     }
 }
