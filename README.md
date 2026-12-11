@@ -10,6 +10,7 @@ following topics:
 - Markov Chains
 - Queueing theory
 - Discrete-Event Simulation
+- Chaos theory and the limits to predictability
 
 The programs rely on the following software packages:
 
